@@ -1,0 +1,9 @@
+# Ignore large model files
+face-api.js-models-master/
+face-api.js-models-master.zip
+*.weights
+*.pbtxt
+
+
+
+
